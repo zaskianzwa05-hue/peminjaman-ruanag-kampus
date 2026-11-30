@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #26334d;
+}
+
+header {
+    background-color: #1d2942;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 21px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #75d2ca;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.hero {
+    background-color: #e1f4f2;
+    padding: 45px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.hero h2 {
+    font-size: 30px;
+}
+
+.hero p {
+    line-height: 1.7;
+}
+
+.button {
+    display: inline-block;
+    background-color: #168b89;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.button:hover {
+    background-color: #106d6b;
+}
+
+.content {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.feature {
+    background-color: #f1f5f9;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #68758a;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select, textarea {
+    padding: 11px;
+    border: 1px solid #ccd3df;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.message {
+    font-weight: bold;
+}
+
+.success {
+    color: green;
+}
+
+.error {
+    color: red;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 25px;
+    }
+}
